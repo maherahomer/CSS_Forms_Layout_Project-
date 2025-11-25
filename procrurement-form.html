@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+ <head>
+    <title>Procurement Entry Form</title>
+    <link rel="stylesheet" href="Pstyle.css">
+ </head>
+    <body>
+        <h1 style="color: rgb(4, 91, 167); font-size:24px; margin-top:8cap; ">Karbu Business Management System</h1>
+        <h2 style="color: rgb(5, 127, 235); font-size:20px; margin:30px 0px 15px 10px; ">Procurement Entry Form</h2>
+        <form action="/submit" method="POST">
+            <label>Supplier Name:</label>
+            <input type="text" name="supplier name"> <br>
+            <label>S.contact:</label>
+            <input type="tel" name="s.contact">
+            <label>Purchase Date:</label>
+            <input type="date" name="purchasedate">
+            <label>Invoice Number:</label>
+            <input type="text" name="invoice-number">
+            <label>Product Name:</label>
+            <input type="text" name="product-name">
+            <label>Product Category:</label>
+            <select id="category" name="category">
+                <option value="">Electronics</option>
+                <option value="">Furniture</option>
+                <option value="">Stationary</option>
+                <option value="">Groceries</option>
+            </select>
+            <!-- pric need addition review --> 
+            <label>Quantity:</label>
+            <input type="number" name="quantity">
+            <label>Price:</label>
+            <input type="number" name="price"><br>
+     <!-- ------------------------------------------------        -->
+            <label>Payment Method:</label>
+            <input type="radio" id="cash" name="paymentmethod" value="cash">
+            <label for="cash">Cash</label>
+            <input type="radio" id="mobile-money" name="paymentmethod" value="mobile-money">
+            <label for="mobile-money">Mobile Money</label>
+              <input type="radio" id="bank-transfer" name="paymentmethod" value="bank-transfer">
+            <label for="bank-transfer">Bank Transfer</label>
+             <input type="radio" id="credit" name="paymentmethod" value="credit">
+            <label for="credit">Credit</label> <br>
+
+            <label>Payment Staus:</label>
+            <input type="radio" id="paid" name="paymentstatus" value="paid">
+            <label for="paid">Paid</label>
+            <input type="radio" id="pending" name="paymentstatus" value="pending">
+            <label for="pending">Pending</label>
+            <input type="radio" id="partial" name="paymentstatus" value="partial">
+            <label for="partial">Partial</label>
+<!-- -------------------------------------------------------- -->
+            <label>Delivery Date:</label>
+            <input type="date" name="deliverydate">
+           <label for="notes">Notes:</label>
+            <textarea id="notes" name="notes" rows="6" cols="60"
+            placeholder="Enter your notes"></textarea>
+ <!-- -------------------------------------------------------            -->
+            <label>Upload the Receipt:</label>
+            <input type="file" id="Receipt" name="Receipt" accept=".jpg,.png,.pdf">
+        
+        
+            <br> <button type="sumbit">Submit</button>
+            <button type="reset">Reset</button>
+
+        </form>
+
+    <a href="sales-entry-form.html" target="_blank">Go to Sales Entery Form</a>
+
+
+
+    </body>
+
+</html>

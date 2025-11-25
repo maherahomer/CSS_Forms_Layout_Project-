@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Sales Entry Form</title>
+    <link rel="stylesheet" href="Pstyle.css">
+  </head>
+  <body>
+    <h1 style="color: rgb(4, 91, 167); font-size:24px; margin-top:8cap; ">Karbu Business Management System</h1>
+    <h2 style="color: rgb(5, 127, 235); font-size:20px; margin:30px 0px 15px 10px; ">Sales Entry Form</h2>
+    <label>Sale Date:</label>
+    <input type="date" name="saledate">
+    <label>Customer Name:</label>
+    <input type="text" name="customername">
+    <label>Contact:</label>
+    <input type="tel" name="rcontact">
+    <label>Email:</label>
+    <input type="email" name="cemail">
+    <label>Customer Type</label>
+    <input type="radio" id="walk-in" name="customertype" value="walk-in">
+      <label for="walk-in">Walk-in</label>
+    <input type="radio" id="regular" mame="customertype" value="regular">
+      <label for="regular">Regular</label>
+    <input type="radio" id="creditcustomer" name="customertype" value="creditcustomer">
+      <label>Credit Customer</label>
+<!-- 77777------------------------------------------------ -->
+    <label>Product/Item Name</label>
+    <input type="text" name="itemname">
+    <label>Product/Item Categoty</label>
+    <select id="category" name="itemcategory">
+      <option>"select"</option>
+      <option value="">Electronics</option>
+      <option value="">Furniture</option>
+      <option value="">Stationary</option>
+      <option value="">Groceries</option>
+    </select>
+<!-- ------need review and adtion-------- -->
+    <label>Quantity Sold</label>
+    <input type="number" name="quantitysold">
+<!-- ----------------------------------------------------->
+    <label>Payment Method</label>
+    <input type="radio" id="cash" name="paymentdmethod" value="cash">
+      <label>Cash</label>
+    <input type="radio" id="mobilemoney" name="paymentmethod" value="mobilemoney">
+      <label>Mobile Money</label>
+    <input type="radio" id="card" name="paymentdmethod" valy="card">
+      <label>Card</label>
+    <input type="radio" id="credit" name="paymentdmethod" value="credit">
+      <label>Credit</label>
+    <label>Amount Paid</label>
+    <input type="number" value="amountpaid">
+    <!-- ------need review and adtion-------- -->
+    <label>Change/Balance</label>
+    <input type="number" name="quantitysold">
+    <label>Sales Person</label>
+    <input type="text" name="salesperson">
+    <label>Additional Notes</label>
+   <textarea id="notes" name="notes" rows="6" cols="60"
+      placeholder="Enter your notes"></textarea>
+  
+        <br> <button type="sumbit">Submit</button>
+            <button type="reset">Reset</button>
+
+
+
+
+
+
+  </body>
+</html>
